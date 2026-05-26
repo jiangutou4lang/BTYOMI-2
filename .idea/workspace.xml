@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="d7a07748-c3bb-4e87-8ff4-9eaa915d80ac" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/.trae/skills/code-guidelines-checker/SKILL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/AppScope/app.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/AppScope/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/AppScope/resources/base/media/app_icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/CODE_GUIDELINES.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/FIX_BY_LI.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/FIX_BY_LIU.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/BuildProfile.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/Index.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/consumer-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/obfuscation-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/compontents/NavItem.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/compontents/PageHeaderComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/compontents/ShopItem.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/constants/CommonConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/constants/NavConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/constants/TabConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/model/BuyingCarModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/model/CommodityModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/model/ExploreModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/model/LazyDataSource.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/model/NavModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/model/ShopModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/utils/LoggerUtil.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/utils/PermissionsUtil.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/ets/utils/PreferencesUtil.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/module.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/avatar1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back0.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back11.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back13.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back14.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back4.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back6.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/back9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/favor.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_attention.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_calendar_and_pencil.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_detail1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_detail2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_detail3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_detail4.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_detail5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_empty.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_launcher_background_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_launcher_background_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_launcher_background_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_product_card.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/ic_product_normal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/icon1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/icon2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/icon3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/icon4.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/icon5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/mi_ic_home.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/mi_ic_right_arrow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/pin_drop.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/base/media/shopping_cart.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/en_US/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/common/src/main/resources/zh_CN/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/obfuscation-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/oh-package-lock.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/ets/constants/TabConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/ets/entryability/EntryAbility.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/ets/pages/LoginPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/ets/pages/NavigationPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/ets/pages/PrivacyPolicyPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/ets/pages/SplashScreenPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/ets/pages/TabPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/module.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/element/color.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/element/float.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/background.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/bottomtab_item.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/bottomtab_item_special.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/cart.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/direction_car.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/foreground.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/ic_launcher_background_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/ic_launcher_background_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/ic_launcher_background_3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/person.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/service.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/settings.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/media/startIcon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/base/profile/main_pages.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/en_US/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/entry/src/main/resources/zh_CN/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/BuildProfile.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/Index.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/consumer-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/obfuscation-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/oh-package-lock.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/components/LearnMoreItemComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/components/MarqueeImageComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/components/VehicleModelActivitiesComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/model/AICarModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/model/BrandModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/pages/AICarSelectPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/pages/BuyingCarDetailPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/pages/BuyingCarPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/ets/service/AICarRecommendService.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/module.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/AI_search.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/brand1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/brand2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/brand_car1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/brand_car3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/chevron_backward.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/configuration.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/detail_back.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_car_param1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_car_param2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_car_param3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_concern.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_folds.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_param1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_param2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_param3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_param4.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_param5.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/ic_param6.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/scan.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/search.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/share.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/split.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/base/media/triangle.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/en_US/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/buyingCar/src/main/resources/zh_CN/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/BuildProfile.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/Index.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/consumer-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/obfuscation-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/oh-package-lock.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/ets/components/ActivityComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/ets/components/ActivityItemComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/ets/components/RecommendationComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/ets/constants/RecommendationConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/ets/pages/ExplorePage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/module.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/base/media/background.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/base/media/chat.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/base/media/public_ic_app.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/base/media/scan.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/base/media/search.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/base/media/split.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/en_US/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/explore/src/main/resources/zh_CN/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/BuildProfile.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/Index.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/consumer-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/obfuscation-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/oh-package-lock.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/ets/components/MajorList.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/ets/constants/HeaderConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/ets/constants/MajorConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/ets/model/MajorModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/ets/pages/MinePage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/ets/pages/SettingsPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/module.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/resources/base/media/avatar.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/resources/base/media/mine_settings.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/resources/en_US/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/mine/src/main/resources/zh_CN/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/BuildProfile.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/Index.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/consumer-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/obfuscation-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/oh-package-lock.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/ets/components/SheetTransition.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/ets/constants/ServiceConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/ets/model/StationModel.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/ets/pages/MyCharge.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/ets/pages/OptimalStation.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/ets/pages/ServicePage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/module.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/element/color.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/back.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/en_search.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/grid1.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/grid2.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/grid3.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/ic_arrow_drop_down.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/ic_collect.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/ic_empty.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/base/media/service_bg.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/en_US/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/service/src/main/resources/zh_CN/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/BuildProfile.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/Index.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/build-profile.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/consumer-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/obfuscation-rules.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/oh-package-lock.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/ets/components/CommodityItemComp.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/ets/constants/ShoppingMallConstants.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/ets/pages/CommodityDetailPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/ets/pages/ShoppingMallPage.ets" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/module.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/base/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/base/media/AI_search.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/base/media/back.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/base/media/background.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/base/media/bag.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/base/media/more.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/base/media/share_windows.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/en_US/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/features/shoppingMall/src/main/resources/zh_CN/element/string.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/hvigor/hvigor-config.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/hvigorfile.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/oh-package-lock.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/oh-package.json5" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BTYOMI-2/screenshots/preview.gif" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HiLogStateProjectLevelPreference">
+    <panelStates>
+      <hilogPanelState>
+        <option name="filterName" value="选中应用的全部日志" />
+        <option name="logPanelType" value="ONLINE" />
+        <option name="processName" value="com.example.auto" />
+      </hilogPanelState>
+    </panelStates>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3E5QjlBnH4ono7b3cZWEXgVLKKm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "127.0.0.1:5555": "5372434441779693050168",
+    "Application.entry.executor": "Run",
+    "MODULE_HAP_TIME": "{\"127.0.0.1:5555entry\":\"2026-05-25T07:09:45.261706800Z\"}",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "ace.nodejs.version": "18.20.1",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/BTYOMI-main"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\BTYOMI-main" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.entry">
+    <configuration name="entry" type="HotReLoadTask" factoryName="Hot Reload">
+      <MODULE_NAME />
+      <REINSTALL_APPLICATION>true</REINSTALL_APPLICATION>
+      <ENVIRONMENT_VARIABLES>[]</ENVIRONMENT_VARIABLES>
+      <DEBUG_LINE_ENABLE_DATA>false</DEBUG_LINE_ENABLE_DATA>
+      <AUTO_DEPENDENCIES_DATA>true</AUTO_DEPENDENCIES_DATA>
+      <WEB_VIEW_DEBUG>false</WEB_VIEW_DEBUG>
+      <INSTALL_FLAGS_CONFIG_KEY />
+      <LAUNCH_FLAGS_CONFIG_KEY />
+      <LAUNCH_ABILITY_CONFIG_TYPE>默认 Ability</LAUNCH_ABILITY_CONFIG_TYPE>
+      <LAUNCH_ABILITY_CONFIG_VALUE />
+      <SYMBOL_DIRS>[]</SYMBOL_DIRS>
+      <DEBUGGER_TYPE>Detect Automatically</DEBUGGER_TYPE>
+      <MULTI_HAP_MODULE_DATA>[]</MULTI_HAP_MODULE_DATA>
+      <SHOW_STATIC_VARIABLES>true</SHOW_STATIC_VARIABLES>
+      <LOGGING_TARGET_CHANNELS>lldb process:gdb-remote packets</LOGGING_TARGET_CHANNELS>
+      <USER_POST_ATTACH_COMMANDS>[]</USER_POST_ATTACH_COMMANDS>
+      <USER_STARTUP_COMMANDS>[]</USER_STARTUP_COMMANDS>
+      <ETS_SOURCE_PARIS>[]</ETS_SOURCE_PARIS>
+      <DEPLOY_MULTI_HAP>false</DEPLOY_MULTI_HAP>
+      <ALL_MODULES>false</ALL_MODULES>
+      <ASAN_ENABLE_DATA>false</ASAN_ENABLE_DATA>
+      <TSAN_ENABLE_DATA>false</TSAN_ENABLE_DATA>
+      <ERROR_INFO_ENHANCE_ENABLE_DATA>false</ERROR_INFO_ENHANCE_ENABLE_DATA>
+      <MULTI_THREAD_CHECK_SELECTED_DATA>false</MULTI_THREAD_CHECK_SELECTED_DATA>
+      <UBSAN_ENABLE_DATA>false</UBSAN_ENABLE_DATA>
+      <HWASAN_ENABLE_DATA>false</HWASAN_ENABLE_DATA>
+      <BINXO_ENABLE_DATA>false</BINXO_ENABLE_DATA>
+      <BLACK_COVERAGE_ENABLE_DATA>false</BLACK_COVERAGE_ENABLE_DATA>
+      <HOT_RELOAD_MODULE_NAME>entry</HOT_RELOAD_MODULE_NAME>
+      <method v="2">
+        <option name="Build.Hvigor.HotReloadBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="entry" type="OhosDebugTask" factoryName="OpenHarmony App">
+      <MODULE_NAME>entry</MODULE_NAME>
+      <REINSTALL_APPLICATION>true</REINSTALL_APPLICATION>
+      <ENVIRONMENT_VARIABLES>[]</ENVIRONMENT_VARIABLES>
+      <DEBUG_LINE_ENABLE_DATA>false</DEBUG_LINE_ENABLE_DATA>
+      <AUTO_DEPENDENCIES_DATA>true</AUTO_DEPENDENCIES_DATA>
+      <WEB_VIEW_DEBUG>false</WEB_VIEW_DEBUG>
+      <INSTALL_FLAGS_CONFIG_KEY />
+      <LAUNCH_FLAGS_CONFIG_KEY />
+      <LAUNCH_ABILITY_CONFIG_TYPE>默认 Ability</LAUNCH_ABILITY_CONFIG_TYPE>
+      <LAUNCH_ABILITY_CONFIG_VALUE />
+      <SYMBOL_DIRS>[]</SYMBOL_DIRS>
+      <DEBUGGER_TYPE>Detect Automatically</DEBUGGER_TYPE>
+      <MULTI_HAP_MODULE_DATA>[]</MULTI_HAP_MODULE_DATA>
+      <SHOW_STATIC_VARIABLES>true</SHOW_STATIC_VARIABLES>
+      <LOGGING_TARGET_CHANNELS>lldb process:gdb-remote packets</LOGGING_TARGET_CHANNELS>
+      <USER_POST_ATTACH_COMMANDS>[]</USER_POST_ATTACH_COMMANDS>
+      <USER_STARTUP_COMMANDS>[]</USER_STARTUP_COMMANDS>
+      <ETS_SOURCE_PARIS>[]</ETS_SOURCE_PARIS>
+      <DEPLOY_MULTI_HAP>false</DEPLOY_MULTI_HAP>
+      <ALL_MODULES>false</ALL_MODULES>
+      <ASAN_ENABLE_DATA>false</ASAN_ENABLE_DATA>
+      <TSAN_ENABLE_DATA>false</TSAN_ENABLE_DATA>
+      <ERROR_INFO_ENHANCE_ENABLE_DATA>false</ERROR_INFO_ENHANCE_ENABLE_DATA>
+      <MULTI_THREAD_CHECK_SELECTED_DATA>false</MULTI_THREAD_CHECK_SELECTED_DATA>
+      <UBSAN_ENABLE_DATA>false</UBSAN_ENABLE_DATA>
+      <HWASAN_ENABLE_DATA>false</HWASAN_ENABLE_DATA>
+      <BINXO_ENABLE_DATA>false</BINXO_ENABLE_DATA>
+      <BLACK_COVERAGE_ENABLE_DATA>false</BLACK_COVERAGE_ENABLE_DATA>
+      <method v="2">
+        <option name="Build.Hvigor.BeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+</project>
