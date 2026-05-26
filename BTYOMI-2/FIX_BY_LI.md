@@ -97,18 +97,29 @@ throw new Error('API返回空结果');
 
 返回格式示例：
 {
+
 "recommendations": [
 {
 "brand": "比亚迪",
+
 "model": "汉EV",
+
 "price": "25.98万",
+
 "range": "605公里",
+
 "powerType": "纯电动",
+
 "bodyType": "轿车",
+
 "seatCount": "5座",
+
 "acceleration": "3.9秒",
+
 "keyFeatures": ["自动驾驶", "全景天窗", "座椅加热", "DiLink系统"],
+
 "matchReason": "比亚迪旗舰电动轿车，搭载刀片电池技术，安全性高",
+
 "image": "brand_car1"
 }
 ]
@@ -126,20 +137,31 @@ throw new Error('API返回空结果');
    /**
 * 转换AI响应为推荐结果格式
   */
+
   private convertAIResponseToResults(aiRecommendations: AICarRecommendation[]): RecommendResult[] {
+
   return aiRecommendations.map((car, index) => {
+
   const result: RecommendResult = {
+
   car,
+
   score: 100 - index * 5, // 按推荐顺序给分
+
   reasons: [car.matchReason]
   };
+
   return result;
   });
   }
 
 // 输出验证
+
 const content = aiResponse.choices[0].message.content;
+
 const parsedResult = JSON.parse(content) as AIResponseContent;
+
 if (!parsedResult.recommendations || !Array.isArray(parsedResult.recommendations)) {
+
 throw new Error('API返回格式不正确');
 }
